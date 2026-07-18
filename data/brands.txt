@@ -1,0 +1,30 @@
+# Brand names monitored for keyword / lookalike (typosquat) abuse.
+# One brand token per line; comments start with #.
+paypal
+google
+microsoft
+office365
+apple
+icloud
+amazon
+netflix
+facebook
+instagram
+whatsapp
+linkedin
+dropbox
+adobe
+netbanking
+sbi
+onlinesbi
+hdfc
+icici
+axisbank
+kotak
+paytm
+phonepe
+irctc
+incometax
+uidai
+epfindia
+cowin

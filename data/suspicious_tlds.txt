@@ -1,0 +1,25 @@
+# TLDs disproportionately abused for phishing / malware (illustrative list).
+zip
+mov
+xyz
+top
+gq
+ml
+cf
+tk
+work
+click
+link
+country
+kim
+loan
+men
+review
+gdn
+rest
+fit
+live
+buzz
+cam
+quest
+sbs

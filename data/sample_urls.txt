@@ -1,0 +1,15 @@
+# Sample URLs for --demo (mix of benign and phishing-style; all illustrative).
+https://www.google.com/search?q=cert-in
+https://onlinesbi.sbi/personal/login
+https://www.incometax.gov.in/iec/foportal/
+https://github.com/arpitgupta369
+https://paypa1-secure-login.xyz/verify?account=1234
+http://192.168.10.55@secure-appleid.com/confirm
+https://xn--pypal-4ve.com/login
+https://account-update.microsoft.com.security-check.top/signin
+https://bit.ly/3xPhish
+https://amaz0n-rewards-claim.click/gift
+http://sbi.netbanking.verify-login.gq/update.php
+https://www.netflix.com/browse
+https://secure-hdfc-bank.support/customer/kyc-update
+https://phonepe-cashback.rewards-offer.buzz/claim?id=99

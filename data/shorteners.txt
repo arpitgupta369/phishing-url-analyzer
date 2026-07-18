@@ -1,0 +1,16 @@
+# Known URL-shortener domains.
+bit.ly
+tinyurl.com
+goo.gl
+t.co
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+t.ly
+rb.gy
+shorturl.at
+adf.ly
+bit.do
+soo.gd
